@@ -1,0 +1,850 @@
+,metro,minutes,way,provider,fee_percent,views,storey,storeys,rooms,total_area,living_area,kitchen_area
+1350, Kommunarka ,11,walk,agency,60,7,7,15,2,58,35,11
+1434,No data,0,walk,agency,20,32,10,14,1,64,64,64
+2500, Salarevo ,16,transport,agency,100,35,11,16,1,64,64,64
+1128, Prospekt Vernadskogo ,16,walk,developer,50,19,1,7,2,58,36,9
+4145,No data,0,walk,agency,0,16,2,12,7,64,64,64
+3883,No data,0,walk,developer,50,34,10,16,2,47,32,8
+3624, Sukharevskaia ,7,walk,developer,50,19,2,5,3,60,47,8
+794, Rasskazovka ,24,walk,owner,0,2,8,11,2,64,64,64
+298, Preobrazhenskaia ploshchad ,8,walk,developer,50,37,8,13,2,80,40,11
+184, Altufevo ,5,walk,owner,0,334,7,12,1,43,30,13
+642, Novokuznetckaia ,4,walk,agency,0,23,2,6,3,64,64,64
+3331,No data,0,walk,developer,70,22,11,14,1,39,21,9
+1613, Buninskaia Alleia ,19,transport,agency,50,35,7,15,1,24,10,5
+3134, Mezhdunarodnaia ,2,walk,developer,0,48,14,85,2,75,68,15
+3378, Rasskazovka ,18,walk,agency,20,24,4,17,1,40,20,9
+2793, Rasskazovka ,12,transport,agency,0,7,16,19,1,64,64,64
+3317, Otradnoe ,14,walk,agency,0,16,4,9,3,64,64,64
+2067, Novokuznetckaia ,10,walk,developer,0,14,3,5,4,142,98,20
+862, Novoperedelkino ,15,walk,agency,50,15,8,17,2,54,32,9
+843, Stakhanovskaia ,11,walk,developer,50,2,213,31924,+,41,20,10
+270, Seligerskaia ,18,walk,developer,50,26,13,17,3,75,53,10
+3159, Filatov Lug ,21,transport,agency,60,29,10,12,2,64,64,64
+4111,No data,0,walk,agency,0,23,3,6,5,64,64,64
+2922, Nakhimovskii prospekt ,18,walk,developer,50,33,14,16,1,41,20,10
+2358, Frunzenskaia ,7,walk,agency,0,29,8,14,3,64,64,64
+2442, Ulitca 1905 goda ,14,walk,agency,0,34,31,44,+,69,45,9
+1088, Ulitca Skobelevskaia ,13,walk,developer,50,23,10,33,1,41,20,10
+2913, Rimskaia ,4,walk,agency,50,5,18,20,1,4,20,15
+2781, Tulskaia ,7,walk,agency,100,9,2,6,1,42,21,8
+4209,No data,0,walk,agency,0,43,1,3,3,64,64,64
+3209, Khovrino ,17,walk,developer,50,3,10,12,3,65,47,9
+2154, Novokuznetckaia ,8,walk,agency,0,12,5,6,1,64,64,64
+3674, Krasnopresnenskaia ,12,walk,owner,0,51,6,8,4,125,82,22
+4213,No data,0,walk,agency,0,57,6,6,7,64,64,64
+2820, Varshavskaia ,12,walk,agency,0,22,7,9,1,64,64,64
+2552, Tretiakovskaia ,1,walk,agency,0,10,5,8,3,130,72,20
+2321, Kropotkinskaia ,6,walk,agency,0,195,3,8,4,200,115,20
+1860, Kropotkinskaia ,3,walk,agency,0,4,6,7,2,58,32,15
+4062,No data,0,walk,agency,0,21,11,12,5,64,64,64
+506, Olkhovaia ,26,transport,agency,0,31,2,7,2,64,64,64
+274, Vodnyi stadion ,16,transport,developer,50,27,12,17,1,40,20,10
+150, Krestianskaia zastava ,10,walk,agency,50,26,11,12,1,64,64,64
+3665, Vodnyi stadion ,8,walk,developer,50,45,5,26,2,70,40,16
+3433, Universitet ,12,transport,agency,0,51,4,14,+,64,64,64
+393, Filatov Lug ,16,transport,developer,70,34,4,4,1,35,19,7
+1929, Barrikadnaia ,14,walk,agency,0,28,15,18,3,64,64,64
+3793, Shchukinskaia ,11,walk,developer,50,29,3,18,2,64,64,64
+693, Krestianskaia zastava ,9,walk,agency,0,62,9,9,3,64,64,64
+1161,No data,0,walk,developer,50,36,23,24,1,56,23,12
+1992, Smolenskaia ,10,walk,agency,0,31,3,4,3,64,64,64
+1052, Shelepikha ,21,walk,agency,0,2,7,36,4,140,80,15
+3496, Mezhdunarodnaia ,3,walk,agency,0,17,21,85,2,64,64,64
+3698, Ramenki ,9,walk,developer,50,15,10,12,2,76,38,10
+109, Novokuznetckaia ,0,walk,agency,50,79,2,8,2,52,26,9
+432, Serpukhovskaia ,9,walk,developer,50,7,11,12,2,48,33,8
+759,No data,0,transport,developer,60,16,3,9,2,4,34,7
+96, Akademicheskaia ,0,walk,agency,50,10,1,5,1,33,20,6
+1829, Barrikadnaia ,11,walk,agency,0,4,3,10,4,120,68,10
+1378, Liublino ,12,transport,agency,50,13,2,8,2,58,31,12
+3043, Bibirevo ,11,walk,agency,50,36,5,12,1,40,20,12
+505, Buninskaia Alleia ,6,walk,agency,0,31,4,17,3,64,64,64
+1563, Miakinino ,36,transport,agency,50,43,3,25,1,35,10,18
+305, Avtozavodskaia ,6,walk,agency,0,15,1,5,2,64,64,64
+650, Turgenevskaia ,4,walk,agency,0,3,3,6,3,64,64,64
+2627, Botanicheskii sad ,9,walk,agency,0,34,8,11,2,71,45,11
+149, Slavianskii bulvar ,3,transport,agency,50,43,20,25,1,64,64,64
+471, Marino ,12,walk,owner,0,11,1,16,1,50,16,9
+1743, Lubianka ,3,walk,agency,0,58,4,5,2,90,83,5
+561,No data,0,walk,developer,0,16,5,22,3,64,64,64
+865,No data,0,walk,agency,50,8,5,5,1,30,18,7
+551, Mitino ,8,walk,agency,0,8,6,17,2,64,64,64
+3752, Filatov Lug ,25,transport,agency,70,36,9,17,1,45,18,11
+1025,No data,0,walk,agency,100,126,4,5,3,53,41,6
+4108,No data,0,walk,agency,0,18,6,8,4,64,64,64
+3936, Bulvar Rokossovskogo ,16,walk,agency,70,6,3,5,3,64,64,64
+584, Vladykino ,10,walk,agency,100,20,1,19,1,64,64,64
+1406,No data,0,transport,developer,50,29,14,24,1,48,22,11
+3429, Fili ,16,walk,developer,50,4,13,15,1,50,22,10
+296,No data,0,walk,agency,0,27,3,11,1,64,64,64
+1474, Buninskaia Alleia ,19,transport,agency,50,13,8,9,1,7,10,17
+1104, Otradnoe ,13,transport,developer,50,16,5,11,2,42,31,7
+2189, Teatralnaia ,10,walk,agency,0,49,4,4,5,64,64,64
+2957, Oktiabrskoe pole ,8,walk,agency,60,28,5,9,1,26,13,6
+1502, Fili ,11,walk,agency,0,5,15,20,2,7,34,11
+2015, Lomonosovskii prospekt ,20,walk,agency,0,48,18,22,2,64,64,64
+1894,No data,0,walk,agency,0,7,3,14,2,40,30,7
+2404, Shabolovskaia ,9,walk,agency,0,145,3,18,4,154,100,15
+1113, Bagrationovskaia ,13,walk,owner,0,7,19,28,1,64,64,64
+2475, Maiakovskaia ,10,walk,developer,30,13,5,9,2,64,64,64
+463, Bulvar Rokossovskogo ,10,walk,developer,50,14,7,22,1,35,19,8
+1320, Beliaevo ,7,walk,agency,80,23,3,5,1,30,16,6
+4166,No data,0,walk,agency,0,22,9,14,4,64,64,64
+1512, Govorovo ,6,walk,agency,50,33,8,25,1,3,24,10
+4045,No data,0,walk,agency,0,10,2,6,5,64,64,64
+2031, Shchukinskaia ,14,walk,agency,0,38,14,48,3,64,64,64
+2247, Maiakovskaia ,10,walk,agency,0,56,3,6,4,64,64,64
+166, Salarevo ,6,transport,agency,50,47,17,25,1,41,20,9
+1995,No data,0,walk,agency,0,183,15,30,4,64,64,64
+3671, Domodedovskaia ,14,walk,developer,50,41,8,16,3,80,56,10
+1411, Sokolniki ,16,walk,developer,0,26,2,6,1,32,18,8
+655, Pushkinskaia ,12,walk,agency,0,43,5,9,4,64,64,64
+2102, Oktiabrskoe pole ,11,transport,agency,0,46,18,24,2,64,64,64
+1769, Minskaia ,13,walk,agency,0,53,1,14,4,200,150,15
+1752, Turgenevskaia ,6,walk,agency,0,13,5,6,3,90,61,5
+297,No data,0,walk,developer,50,48,2,19,3,90,50,10
+3441, Fili ,17,walk,developer,50,27,6,21,1,44,21,10
+3193, Chistye prudy ,6,walk,agency,0,28,3,6,4,200,145,30
+2789, Krasnoselskaia ,9,transport,owner,0,11,4,4,2,64,64,64
+1505,No data,0,walk,agency,50,12,9,17,1,38,20,9
+157, Teplyi Stan ,6,walk,agency,50,87,5,12,1,39,20,10
+817, Govorovo ,6,walk,developer,50,11,13,17,1,43,18,10
+2283, Pushkinskaia ,12,walk,agency,0,177,5,6,4,64,64,64
+1882, Belorusskaia ,7,walk,agency,0,12,6,10,4,134,74,15
+530,No data,0,walk,developer,50,50,10,16,2,56,35,10
+3668, Babushkinskaia ,12,transport,developer,70,12,7,21,1,44,24,16
+151, Shabolovskaia ,5,walk,agency,50,21,9,12,1,46,26,8
+1878, Ulitca 1905 goda ,18,walk,agency,0,15,20,22,+,150,110,20
+1659,No data,0,walk,developer,50,25,7,9,3,65,49,7
+2098, Shelepikha ,12,walk,agency,50,31,6,9,2,58,32,9
+511, Okruzhnaia ,11,walk,owner,0,10,2,5,1,18,14,2
+1609, Buninskaia Alleia ,5,transport,agency,50,0,16,17,3,8,39,10
+3121, Dobryninskaia ,7,walk,agency,0,54,12,16,+,64,64,64
+84, Lesoparkovaia ,0,walk,agency,100,4,2,12,1,39,20,9
+1451, Buninskaia Alleia ,30,transport,agency,50,51,2,3,1,5,16,9
+932, Bulvar Rokossovskogo ,19,walk,owner,0,3,12,24,2,54,28,12
+2493, Orekhovo ,10,walk,developer,50,36,16,17,1,39,20,10
+2564, Prospekt Mira ,8,walk,agency,0,195,11,14,3,127,77,16
+3962, Sokol ,13,walk,agency,0,130,15,50,3,64,64,64
+2602, Oktiabrskoe pole ,8,walk,agency,0,65,11,14,3,150,78,26
+3528, Okhotnyi riad ,8,walk,developer,0,15,10,14,2,64,64,64
+4165,No data,0,walk,agency,0,5,22,62,3,64,64,64
+3865, Salarevo ,19,walk,developer,50,39,23,24,1,34,19,8
+3664, Solntcevo ,3,walk,developer,50,20,10,22,1,64,64,64
+314, Smolenskaia ,11,walk,developer,0,44,12,16,3,64,64,64
+2092, Babushkinskaia ,5,walk,agency,30,26,11,12,+,64,64,64
+3711,No data,0,walk,developer,0,8,12,14,1,38,19,9
+2764, Sokolniki ,11,walk,developer,50,30,10,12,2,48,32,8
+2119, Mezhdunarodnaia ,6,walk,agency,0,21,20,79,2,64,64,64
+1032, Pervomaiskaia ,14,transport,agency,100,28,10,16,2,52,33,9
+755, Tcaritcyno ,17,walk,owner,0,13,4,5,3,55,37,6
+308,No data,0,walk,owner,0,47,2,22,1,35,11,12
+366,No data,0,walk,developer,50,10,9,16,1,38,19,9
+3607, Mezhdunarodnaia ,5,walk,owner,0,7,63,68,1,64,64,64
+254, Khovrino ,17,walk,agency,50,49,9,16,1,64,64,64
+2267, Kitai-gorod ,15,walk,agency,0,155,5,32,3,64,64,64
+2481, Mezhdunarodnaia ,6,walk,developer,0,190,31,73,3,64,64,64
+1670, Serpukhovskaia ,3,walk,developer,50,65,4,5,1,40,20,7
+2659, Planernaia ,13,walk,developer,40,33,4,9,1,3,19,7
+1210, Pervomaiskaia ,13,walk,developer,50,8,2,5,1,31,18,7
+1298,No data,0,walk,agency,80,10,4,10,3,95,50,10
+3571, Altufevo ,17,walk,owner,0,12,17,24,2,64,64,64
+1756, Kropotkinskaia ,6,walk,agency,0,55,3,8,4,200,140,58
+3469, Babushkinskaia ,18,walk,developer,50,36,5,14,2,40,28,8
+1163, Maiakovskaia ,9,walk,agency,0,9,7,8,3,64,64,64
+1598, Buninskaia Alleia ,19,transport,agency,50,15,11,17,1,4,12,24
+1846, Novoslobodskaia ,10,walk,agency,0,56,4,8,5,280,216,14
+3885, Tcaritcyno ,20,walk,owner,0,17,2,16,1,64,64,64
+3812, Novoperedelkino ,12,walk,developer,40,24,6,22,1,64,64,64
+1351, Novogireevo ,11,walk,agency,50,20,3,5,3,55,44,6
+733, Mezhdunarodnaia ,5,walk,owner,0,10,47,65,1,64,64,64
+1873, Novoslobodskaia ,7,walk,agency,0,4,3,14,2,56,28,10
+731, Novogireevo ,14,transport,developer,50,41,4,17,2,53,33,9
+889, Fonvizinskaia ,11,walk,developer,50,54,11,17,2,58,36,10
+2473, Solntcevo ,10,walk,owner,0,12,8,19,1,64,64,64
+691, Tverskaia ,6,walk,agency,0,45,4,4,3,64,64,64
+3160, Babushkinskaia ,14,transport,agency,0,24,4,6,4,64,64,64
+179, Dubrovka ,11,walk,owner,0,182,10,16,1,43,30,13
+188,No data,0,walk,owner,0,227,7,9,1,42,30,12
+1207,No data,0,transport,owner,0,9,10,12,2,60,33,11
+2259, Novoslobodskaia ,10,walk,agency,0,22,4,19,5,64,64,64
+3280, Pechatniki ,8,walk,developer,0,27,10,16,1,48,19,11
+2684, Pushkinskaia ,7,walk,agency,100,195,4,8,3,64,64,64
+196, Elektrozavodskaia ,0,walk,agency,0,5,0,0,1,33,14,6
+798, Bulvar Admirala Ushakova ,12,transport,developer,50,48,7,15,1,40,20,10
+3669, Kolomenskaia ,14,walk,developer,50,42,1,9,3,64,64,64
+3074, Arbatskaia ,11,walk,developer,50,29,12,24,1,64,64,64
+1029, Liublino ,13,walk,agency,60,67,7,19,3,82,54,13
+1818,No data,0,walk,agency,0,4,7,22,2,64,64,64
+3079, Alekseevskaia ,8,walk,owner,0,59,8,10,4,73,52,5
+1034, Alma-Atinskaia ,14,walk,agency,100,16,10,14,1,40,20,8
+4138,No data,0,walk,agency,0,38,1,9,5,64,64,64
+3419, Alma-Atinskaia ,5,walk,developer,50,20,6,17,2,64,64,64
+1780,No data,0,walk,agency,0,27,3,6,4,200,119,18
+315, Skhodnenskaia ,10,walk,developer,50,32,12,12,1,40,20,10
+538, Piatnitckoe shosse ,41,transport,developer,50,215,17,22,2,64,64,64
+1268, Tulskaia ,12,walk,agency,70,22,4,5,2,43,27,7
+144, Zhulebino ,10,walk,agency,50,9,6,12,1,64,64,64
+318, Mezhdunarodnaia ,3,walk,developer,0,208,51,85,2,64,64,64
+2506,No data,0,walk,developer,50,50,11,17,1,50,23,12
+3964, Barrikadnaia ,14,walk,agency,0,20,15,16,3,140,100,20
+3842, Tushinskaia ,4,walk,agency,0,11,4,5,2,64,64,64
+856, Nekrasovka ,21,transport,agency,70,9,10,14,1,40,19,9
+1778, Narodnoe Opolchenie ,14,walk,agency,0,58,19,20,3,110,93,15
+764, Fili ,16,walk,developer,50,41,12,16,3,64,64,64
+838, Seligerskaia ,12,walk,developer,50,37,7,9,1,19,13,3
+220, Solntcevo ,5,walk,agency,50,14,15,16,1,42,22,10
+1898, Bulvar Rokossovskogo ,12,transport,agency,0,13,4,9,1,34,20,8
+4136,No data,0,walk,agency,0,38,5,6,4,64,64,64
+2127, Maiakovskaia ,8,walk,agency,0,34,5,6,4,64,64,64
+2988,No data,0,walk,agency,50,6,1,12,2,48,33,6
+1233, Chkalovskaia ,8,walk,agency,100,8,6,12,1,32,21,9
+3802, Tulskaia ,10,walk,developer,50,32,7,9,1,32,18,7
+3081, Mezhdunarodnaia ,6,walk,developer,0,22,13,77,2,64,64,64
+3944,No data,0,walk,developer,50,18,5,9,1,33,18,7
+744,No data,0,walk,developer,50,30,7,17,1,36,19,9
+1777, Barrikadnaia ,14,walk,agency,0,50,14,15,4,230,191,37
+969, Beliaevo ,16,walk,developer,50,32,4,12,1,34,19,9
+3406, Aeroport ,5,walk,developer,0,115,1,16,1,64,64,64
+1662, Tushinskaia ,10,walk,developer,50,35,1,5,+,64,64,64
+17, Preobrazhenskaia ploshchad ,5,walk,realtor,50,75,3,9,1,48,22,11
+2611, Kitai-gorod ,15,walk,agency,0,54,12,33,2,66,38,7
+205, Marino ,0,transport,owner,0,35,0,0,2,54,42,10
+1392,No data,0,walk,agency,50,13,9,25,2,68,36,11
+676, Kurskaia ,8,walk,agency,0,146,4,7,2,64,64,64
+1176, Tverskaia ,4,walk,agency,0,26,2,5,4,64,64,64
+2178, Novokuznetckaia ,3,walk,agency,0,5,10,12,3,64,64,64
+2057, Maiakovskaia ,7,walk,agency,0,33,8,12,3,64,64,64
+438, VDNKh ,21,walk,developer,50,7,20,22,1,40,20,10
+1421, Belomorskaia ,15,transport,developer,25,25,4,9,3,60,42,6
+705, Prospekt Mira ,8,walk,agency,0,47,3,14,3,117,66,12
+4143,No data,0,walk,agency,0,65,7,14,5,64,64,64
+211, Solntcevo ,0,transport,agency,0,46,15,17,1,40,20,8
+1966, Okhotnyi riad ,3,walk,agency,0,218,10,10,3,64,64,64
+70, Planernaia ,20,walk,realtor,40,54,10,12,2,46,31,7
+238, Tekstilshchiki ,12,walk,agency,50,25,3,14,1,39,21,9
+4156,No data,0,walk,agency,0,11,43,68,3,64,64,64
+3192, Riazanskii prospekt ,17,walk,agency,0,19,9,9,1,64,64,64
+1501, Piatnitckoe shosse ,42,transport,agency,50,47,13,14,2,7,25,9
+33, Krasnopresnenskaia ,3,walk,realtor,0,2180,5,5,3,74,30,30
+3178, Mezhdunarodnaia ,7,walk,developer,0,120,52,75,2,64,64,64
+4180,No data,0,walk,agency,0,48,8,10,5,64,64,64
+8, Medvedkovo ,15,walk,realtor,50,481,1,12,1,38,19,7
+1830, Maiakovskaia ,8,walk,agency,0,22,2,4,4,120,93,15
+3929, Novoperedelkino ,10,walk,agency,0,14,6,14,1,64,64,64
+3013,No data,0,walk,agency,0,23,5,8,2,85,55,10
+3399, Nekrasovka ,13,walk,agency,41,37,10,25,2,46,35,10
+2677, Tushinskaia ,4,walk,agency,100,18,16,16,1,38,20,10
+602, Kuntcevskaia ,12,walk,agency,0,40,7,25,4,230,181,15
+2078, Sokolniki ,19,walk,agency,40,6,5,12,2,6,34,9
+120,No data,0,walk,agency,100,200,4,5,3,53,41,6
+3642, Shelepikha ,5,walk,developer,40,47,2,53,2,45,32,8
+3328, Botanicheskii sad ,14,walk,developer,60,19,2,4,2,45,33,8
+2399, Arbatskaia ,6,walk,agency,0,10,3,6,3,130,87,16
+2822, Marina Roshcha ,10,walk,owner,0,0,4,9,2,45,27,6
+175, Liublino ,5,walk,agency,50,92,6,14,1,39,20,10
+1657, Pervomaiskaia ,9,walk,developer,50,4,3,5,2,45,32,6
+1330,No data,0,walk,agency,50,21,8,12,1,38,20,8
+746, Polianka ,2,walk,owner,0,0,6,13,1,42,30,14
+2929, Dinamo ,9,walk,agency,30,46,9,18,3,57,35,11
+3542, Oktiabrskoe pole ,5,walk,developer,50,10,4,14,2,45,32,8
+1672,No data,0,walk,agency,60,25,5,17,2,60,34,10
+3653, Filatov Lug ,9,walk,owner,0,0,12,15,3,64,64,64
+1714, Bibirevo ,15,transport,agency,50,35,4,9,1,35,20,7
+2314, Ramenki ,15,walk,agency,0,4,14,16,3,80,51,21
+871, Bibirevo ,13,walk,agency,80,24,10,12,3,64,64,64
+1204, Tulskaia ,6,walk,developer,60,31,12,16,1,34,23,8
+3700, Begovaia ,5,walk,agency,0,2,30,44,3,110,75,15
+2337,No data,0,walk,agency,0,15,2,4,4,150,72,20
+596, Solntcevo ,3,transport,developer,50,0,3,3,1,64,64,64
+2925, Kommunarka ,26,transport,agency,60,8,6,17,1,39,20,10
+2545, Prospekt Vernadskogo ,8,walk,agency,0,35,2,25,3,111,62,16
+2320, Turgenevskaia ,4,walk,agency,0,39,3,5,3,180,125,17
+2636, Tverskaia ,4,walk,agency,0,27,2,5,4,158,85,18
+1814, Lomonosovskii prospekt ,20,walk,agency,0,66,18,19,2,68,45,10
+3185, Skhodnenskaia ,21,walk,developer,50,24,10,12,1,40,20,9
+2856, Rasskazovka ,10,transport,developer,50,183,8,9,1,43,19,12
+599, Kolomenskaia ,18,transport,developer,50,12,8,12,1,64,64,64
+869, Seligerskaia ,16,walk,agency,50,5,3,16,1,38,20,9
+4056,No data,0,walk,agency,0,20,8,10,4,64,64,64
+93, Strogino ,0,walk,agency,80,27,19,24,2,45,23,6
+4092,No data,0,walk,agency,0,21,4,5,4,64,64,64
+2567, Shelepikha ,21,walk,agency,30,20,2,19,3,98,80,15
+1499, Babushkinskaia ,14,transport,agency,50,31,3,11,1,64,64,64
+1180,No data,0,walk,developer,50,10,10,14,1,39,20,10
+3584, Vodnyi stadion ,5,walk,agency,0,19,1,5,1,64,64,64
+915,No data,0,walk,owner,0,16,36,37,3,100,60,20
+720, Krasnoselskaia ,9,walk,agency,50,7,1,5,1,3,18,7
+3765, Volokolamskaia ,12,walk,agency,60,21,10,25,1,47,22,12
+1178, Krylatskoe ,11,transport,developer,0,22,2,7,3,150,65,18
+3218, Seligerskaia ,4,walk,developer,50,40,6,16,1,36,19,9
+555,No data,0,walk,agency,0,7,1,2,1,64,64,64
+544, Novogireevo ,5,walk,developer,50,22,1,14,2,45,32,8
+643, Arbatskaia ,10,walk,agency,0,186,3,5,2,5,71,15
+3660,No data,0,transport,owner,0,6,12,12,1,64,64,64
+1073, Stakhanovskaia ,18,walk,developer,0,12,5,5,2,44,29,6
+1444, Filatov Lug ,5,walk,agency,50,20,5,15,2,57,21,20
+351,No data,0,walk,developer,50,5,6,16,2,76,38,12
+978, Iugo-Zapadnaia ,5,walk,developer,50,21,2,9,1,36,19,7
+2843,No data,0,walk,developer,50,30,6,12,1,64,64,64
+670, Smolenskaia ,11,walk,agency,0,71,7,16,4,64,64,64
+1641, Salarevo ,12,walk,agency,50,17,10,25,2,64,64,64
+960, Salarevo ,13,transport,developer,50,35,11,17,3,75,60,12
+680, Lubianka ,3,walk,agency,0,28,4,5,2,64,64,64
+3816, Olkhovaia ,9,transport,developer,70,13,10,18,1,40,19,10
+69, Liublino ,5,walk,realtor,0,158,3,5,2,55,32,12
+2936, Shelepikha ,5,walk,agency,0,23,7,23,3,80,55,10
+2603, Universitet ,12,walk,agency,0,55,5,9,3,79,58,10
+2303, Nagatinskaia ,15,walk,agency,0,18,14,22,3,117,72,9
+1398, Bratislavskaia ,21,walk,agency,50,12,15,25,1,36,16,11
+1586, Buninskaia Alleia ,21,transport,agency,50,17,2,17,1,6,9,5
+2543, Novokuznetckaia ,8,walk,agency,0,15,5,6,1,64,64,64
+1510,No data,0,walk,agency,50,14,6,9,1,5,23,5
+3423, Nekrasovka ,16,walk,agency,30,16,10,17,1,45,20,14
+1228, Ulitca Akademika Iangelia ,11,walk,agency,100,32,9,17,1,54,20,10
+2917, Rechnoi vokzal ,10,walk,developer,50,19,23,35,1,50,22,12
+3751, VDNKh ,22,walk,agency,50,11,19,21,+,64,64,64
+2899, Tekstilshchiki ,15,walk,developer,0,70,1,5,1,64,64,64
+3265, Vodnyi stadion ,14,walk,owner,0,11,21,23,1,64,64,64
+857, Bibirevo ,6,walk,agency,70,12,4,12,2,54,32,8
+3689, Narodnoe Opolchenie ,27,walk,developer,40,0,19,22,2,64,64,64
+809, Timiriazevskaia ,11,walk,developer,50,15,5,14,2,55,35,9
+2377, Krasnye vorota ,10,walk,agency,0,7,5,6,5,131,86,6
+1106, Belomorskaia ,8,walk,developer,50,20,18,26,2,53,32,9
+2835, Aviamotornaia ,10,walk,developer,50,21,19,23,1,37,20,9
+61, Taganskaia ,15,walk,realtor,50,330,3,5,2,78,30,18
+2586, Kievskaia ,6,walk,agency,0,7,3,12,3,75,52,8
+2107, Oktiabrskoe pole ,20,walk,agency,0,2,7,24,1,64,64,64
+1691,No data,0,walk,owner,0,6,9,14,2,61,45,13
+881, Iasenevo ,8,walk,developer,50,24,17,23,2,64,64,64
+2725, Belorusskaia ,7,walk,agency,0,28,6,10,4,132,71,18
+2673, Marina Roshcha ,18,walk,owner,0,37,2,3,2,64,64,64
+14, Taganskaia ,10,walk,realtor,50,956,3,5,3,75,48,12
+3176, Kommunarka ,20,walk,developer,50,34,13,17,1,49,19,12
+3186, Okskaia ,7,walk,agency,80,15,3,14,1,39,21,8
+3819, Piatnitckoe shosse ,11,transport,owner,0,8,16,25,2,57,28,13
+4018,No data,0,walk,developer,30,11,11,22,1,64,64,64
+3998, Ramenki ,11,walk,developer,50,23,16,52,2,64,64,64
+2159, Smolenskaia ,11,walk,agency,0,117,6,16,4,64,64,64
+3813, Rasskazovka ,10,walk,developer,50,7,17,20,1,40,20,10
+1157, Seligerskaia ,10,transport,developer,50,34,3,12,1,42,20,10
+2600, Kropotkinskaia ,8,walk,agency,0,53,2,16,1,32,20,8
+1666, Olkhovaia ,16,transport,agency,50,6,7,9,1,8,16,10
+2669, Sukharevskaia ,9,walk,developer,0,61,17,19,1,64,64,64
+4153,No data,0,walk,agency,0,14,32,57,4,64,64,64
+3276, Barrikadnaia ,4,walk,developer,50,5,17,30,2,53,33,9
+1543, Narodnoe Opolchenie ,17,walk,agency,50,2,5,5,2,45,26,5
+2287, Tretiakovskaia ,5,walk,agency,0,31,2,6,4,64,64,64
+805,No data,0,walk,developer,84,27,2,25,2,60,40,11
+2894,No data,0,walk,agency,50,34,2,10,1,64,64,64
+51, Kaluzhskaia ,15,walk,realtor,50,11,6,22,1,34,16,9
+1515, Buninskaia Alleia ,17,transport,agency,0,43,4,9,1,5,11,16
+457, Beliaevo ,8,walk,developer,80,39,16,22,+,64,64,64
+2339, Park kultury ,8,walk,agency,0,0,2,4,3,200,160,30
+751, Paveletckaia ,7,walk,developer,0,1,3,9,3,85,63,9
+410, Trubnaia ,8,walk,developer,0,29,3,5,2,75,35,30
+3595, Kuzminki ,18,walk,developer,50,26,14,23,2,57,35,10
+2704, Okhotnyi riad ,9,walk,agency,0,18,8,10,2,63,38,10
+1482,No data,0,transport,agency,0,16,9,14,3,64,64,64
+2609, Arbatskaia ,12,walk,agency,0,46,1,7,4,133,62,15
+1041,No data,0,transport,agency,80,8,13,14,2,55,33,7
+1321, Iuzhnaia ,4,walk,agency,30,29,12,17,2,60,36,10
+2515, Planernaia ,12,walk,agency,0,4,10,12,2,64,64,64
+4120,No data,0,walk,agency,0,36,13,16,4,64,64,64
+790, Oktiabrskaia ,4,walk,developer,50,30,3,14,3,79,57,10
+1038, Timiriazevskaia ,8,walk,agency,100,17,5,9,1,33,19,6
+1071, Novogireevo ,10,walk,developer,50,24,4,23,2,62,36,9
+468, Kolomenskaia ,4,transport,developer,50,4,2,19,1,40,20,10
+2615, Oktiabrskaia ,9,walk,agency,0,19,8,8,5,170,104,15
+1123, Kolomenskaia ,16,transport,owner,0,10,2,19,1,40,20,10
+618, Ploshchad Ilicha ,9,walk,agency,0,7,3,13,1,64,64,64
+958,No data,0,walk,developer,40,25,9,15,1,64,64,64
+3757, Prazhskaia ,14,walk,agency,100,39,2,17,3,80,54,13
+132, Studencheskaia ,0,walk,agency,100,7,4,8,2,50,33,8
+807, Bulvar Admirala Ushakova ,4,walk,developer,60,49,11,17,3,64,64,64
+1921, Minskaia ,9,walk,agency,0,4,1,15,4,64,64,64
+2346, Arbatskaia ,14,walk,agency,0,11,6,7,3,180,115,20
+3153, Buninskaia Alleia ,9,walk,owner,0,20,14,24,1,64,64,64
+3589, Otradnoe ,19,walk,developer,50,19,3,25,2,44,32,8
+1590, Kommunarka ,17,transport,agency,50,39,9,16,2,64,64,64
+2177, Tretiakovskaia ,5,walk,agency,0,30,5,5,3,64,64,64
+1891, VDNKh ,8,walk,agency,0,4,14,14,2,48,26,10
+3271, Ulitca Akademika Iangelia ,20,walk,developer,80,11,13,14,+,64,64,64
+2023, Aeroport ,8,walk,agency,0,8,6,19,4,64,64,64
+3422, Ulitca Gorchakova ,5,walk,developer,50,16,7,9,1,60,22,15
+4000, Sviblovo ,7,walk,developer,50,9,11,17,1,33,18,8
+414, Ulitca Starokachalovskaia ,11,walk,agency,0,15,14,17,1,64,64,64
+3195, Domodedovskaia ,16,walk,agency,0,51,9,19,3,81,60,10
+4127,No data,0,walk,agency,0,33,4,19,6,64,64,64
+3613, Chertanovskaia ,12,walk,developer,50,37,2,12,1,35,19,8
+3336, Belorusskaia ,9,walk,developer,50,40,2,5,2,55,35,8
+4038, Delovoi tcentr ,6,walk,agency,0,6,25,69,3,64,64,64
+3128, Dobryninskaia ,7,walk,agency,0,63,6,16,3,64,64,64
+2413, Avtozavodskaia ,14,walk,owner,0,4,14,14,+,64,64,64
+330, Shelepikha ,5,walk,developer,0,30,26,53,3,64,64,64
+3615, Beliaevo ,9,walk,developer,50,27,4,12,3,64,64,64
+1461, Filatov Lug ,6,walk,agency,50,26,4,16,1,64,64,64
+3965, Ulitca Skobelevskaia ,3,walk,agency,50,20,18,24,3,78,60,11
+2505,No data,0,walk,owner,0,15,7,14,2,64,64,64
+134, Nekrasovka ,0,walk,agency,100,29,12,20,2,56,34,10
+2088, Aeroport ,7,walk,agency,50,4,6,10,4,130,80,10
+2260, Smolenskaia ,5,walk,agency,0,156,226,6167,2,64,64,64
+3299, Proletarskaia ,12,walk,developer,50,13,3,9,2,38,28,7
+494, Sukharevskaia ,6,walk,developer,50,6,3,17,3,87,48,10
+1258, Tulskaia ,12,walk,agency,50,39,6,10,2,65,36,10
+990, Dmitrovskaia ,15,walk,developer,100,21,14,47,1,64,64,64
+490,No data,0,transport,agency,0,59,3,9,4,64,64,64
+3198, Ulitca Skobelevskaia ,17,walk,developer,50,1,17,33,1,40,20,10
+2854, Park kultury ,14,walk,agency,0,13,1,5,3,64,64,64
+4067,No data,0,walk,agency,0,14,34,57,4,64,64,64
+32, Izmailovskaia ,15,walk,owner,0,1471,5,5,2,50,30,7
+3714, Kuzminki ,13,transport,developer,50,24,14,23,2,60,37,10
+3418, Kakhovskaia ,8,walk,agency,20,9,10,16,1,45,20,9
+1264, Chistye prudy ,9,walk,agency,50,34,1,5,3,72,53,8
+1849, Tretiakovskaia ,2,walk,agency,0,56,2,6,3,140,101,16
+4119,No data,0,walk,agency,0,37,9,10,5,64,64,64
+1507, Dmitrovskaia ,15,walk,agency,0,54,31,47,2,64,64,64
+3917, Bagrationovskaia ,4,walk,developer,50,11,3,5,3,58,43,6
+3786, Shchelkovskaia ,3,transport,agency,60,0,8,9,3,63,43,8
+2750, Smolenskaia ,6,walk,agency,0,39,7,9,5,196,90,40
+3270, Mezhdunarodnaia ,7,walk,developer,0,25,49,75,2,64,64,64
+3907, Ulitca Skobelevskaia ,17,walk,developer,50,23,8,23,1,39,20,10
+1361, Bratislavskaia ,10,transport,agency,50,16,3,17,1,38,19,9
+2574,No data,0,walk,agency,0,178,4,35,5,300,128,30
+1731, Maiakovskaia ,10,walk,agency,0,57,8,10,2,62,42,6
+621, TcSKA ,7,walk,agency,0,5,4,15,2,47,33,6
+3860, Filatov Lug ,29,transport,agency,60,43,7,9,2,64,64,64
+1417, Shelepikha ,14,walk,developer,25,11,12,48,2,64,64,64
+2579, Arbatskaia ,6,walk,agency,0,8,5,7,4,130,84,20
+1592, Salarevo ,20,walk,agency,50,20,2,24,1,2,11,20
+2628,No data,0,walk,agency,0,38,25,25,3,90,70,10
+2083, Perovo ,15,walk,agency,50,2,3,5,1,64,64,64
+229, Altufevo ,12,walk,agency,50,45,10,12,1,43,24,8
+3590, Nekrasovka ,7,walk,developer,60,0,14,17,2,57,34,12
+598, Tulskaia ,12,walk,developer,0,27,1,9,1,64,64,64
+1741, Slavianskii bulvar ,16,walk,agency,0,60,7,23,3,132,46,16
+683, Krasnye vorota ,7,walk,agency,0,132,3,6,6,64,64,64
+2484, Nagornaia ,18,walk,agency,0,7,7,9,3,64,64,64
+170, Perovo ,5,walk,agency,50,54,4,9,1,39,20,10
+3357, Maiakovskaia ,4,walk,developer,0,20,6,8,2,80,35,15
+23, Pionerskaia ,5,walk,realtor,50,56,7,17,2,62,36,10
+371, Khovrino ,14,walk,developer,0,5,3,9,2,45,34,6
+3070, Ulitca Skobelevskaia ,11,walk,developer,50,12,16,17,1,40,21,9
+3699,No data,0,walk,developer,50,28,13,17,1,35,19,8
+3652,No data,0,walk,agency,0,10,2,7,1,64,64,64
+2700, Smolenskaia ,9,walk,agency,0,33,5,6,2,62,34,14
+1295, Seligerskaia ,12,transport,agency,0,26,24,24,3,90,52,13
+4110,No data,0,walk,agency,0,28,43,76,3,64,64,64
+408,No data,0,walk,developer,22,7,2,5,2,52,32,6
+1174, Volzhskaia ,14,walk,developer,50,11,3,16,2,53,33,8
+3260, Tcvetnoi bulvar ,4,walk,agency,0,191,2,5,4,201,106,12
+3187,No data,0,walk,owner,0,38,5,5,1,36,18,6
+3526,No data,0,walk,agency,0,14,2,2,1,64,64,64
+4240,No data,0,walk,agency,0,122,1,3,6,64,64,64
+1454, Alma-Atinskaia ,12,walk,agency,50,19,10,17,1,64,64,64
+1051, Shelepikha ,21,walk,agency,0,5,7,36,3,74,42,10
+682, Timiriazevskaia ,10,walk,agency,0,136,5,12,6,232,130,21
+2328, Borovitckaia ,11,walk,agency,0,3,8,13,3,130,53,15
+4239,No data,0,walk,agency,0,77,4,48,5,64,64,64
+45, Piatnitckoe shosse ,23,transport,realtor,60,157,5,5,2,44,34,6
+568, Fonvizinskaia ,12,walk,developer,50,20,9,14,2,55,35,9
+879, Prospekt Mira ,9,walk,developer,50,18,9,12,1,35,19,8
+3774, Medvedkovo ,21,walk,agency,60,23,3,5,1,28,12,5
+43, Sviblovo ,15,walk,realtor,50,481,3,5,1,64,64,64
+3531, Kolomenskaia ,19,walk,developer,50,9,12,21,1,64,64,64
+2702, Belorusskaia ,7,walk,agency,0,11,4,11,4,150,83,10
+2585, Frunzenskaia ,9,walk,agency,0,21,9,11,2,70,50,10
+2507, Babushkinskaia ,17,walk,developer,50,44,9,9,3,70,45,7
+1533,No data,0,walk,agency,50,17,1,14,1,64,64,64
+576, Prospekt Vernadskogo ,6,walk,agency,100,5,5,5,2,64,64,64
+3783, Beliaevo ,4,walk,agency,50,13,11,17,2,54,32,10
+3987, Narodnoe Opolchenie ,20,walk,developer,50,16,9,27,2,55,35,10
+2364, Smolenskaia ,4,walk,agency,0,20,4,6,4,206,138,16
+251,No data,0,walk,agency,50,26,3,5,2,44,28,6
+1315, Sviblovo ,9,transport,agency,30,33,2,25,4,135,79,12
+1366, Iasenevo ,13,walk,agency,80,19,2,9,2,42,28,6
+4178,No data,0,walk,agency,0,137,3,11,4,64,64,64
+3741, Rechnoi vokzal ,9,walk,owner,0,0,2,9,1,64,64,64
+2794, Sviblovo ,9,walk,developer,50,21,13,17,1,40,20,10
+3246, Medvedkovo ,13,walk,developer,50,3,22,22,1,39,20,10
+1550, Govorovo ,5,walk,agency,50,13,6,14,1,3,15,8
+1001, Altufevo ,9,walk,developer,50,14,10,16,2,64,64,64
+325, Buninskaia Alleia ,15,transport,developer,50,12,6,18,1,28,19,6
+1293, Buninskaia Alleia ,5,transport,agency,100,6,10,18,1,43,12,23
+2800,No data,0,walk,developer,40,10,2,9,1,35,20,8
+2381,No data,0,walk,agency,0,2,2,14,3,140,129,10
+2334,No data,0,walk,agency,0,59,3,8,3,146,105,15
+1760, Kurskaia ,12,walk,agency,0,59,3,5,3,155,138,15
+2939, Medvedkovo ,9,walk,agency,60,21,2,12,2,51,30,10
+3390, Ulitca Gorchakova ,9,walk,developer,50,30,10,10,2,53,33,8
+1117, Seligerskaia ,12,transport,developer,50,49,10,24,3,86,58,13
+3262, Tverskaia ,7,walk,agency,0,31,7,8,2,70,36,18
+2827, Bratislavskaia ,13,transport,owner,0,10,8,9,1,41,21,8
+3355, Ramenki ,9,walk,developer,40,43,2,18,2,74,35,17
+2422,No data,0,walk,agency,50,16,5,9,1,33,19,8
+1412, Belomorskaia ,12,walk,owner,0,20,18,19,1,45,20,12
+497, Kuzminki ,21,walk,developer,50,27,23,23,+,62,36,10
+1407, Vykhino ,10,walk,developer,60,28,7,9,2,45,30,6
+3001, Ulitca 1905 goda ,18,walk,agency,0,133,20,22,+,120,78,16
+1149, Avtozavodskaia ,11,walk,developer,50,58,5,10,3,90,55,10
+309,No data,0,walk,developer,0,20,2,5,2,43,29,6
+2242, Arbatskaia ,6,walk,agency,0,6,3,8,3,64,64,64
+2547, Kutuzovskaia ,5,walk,agency,0,13,3,9,2,70,40,18
+810, Babushkinskaia ,20,walk,developer,50,21,4,16,2,57,36,9
+3133, Babushkinskaia ,5,walk,developer,0,37,8,9,1,64,64,64
+2788, Ramenki ,15,walk,developer,50,36,10,21,3,90,50,10
+3512, Taganskaia ,8,walk,developer,50,12,8,10,2,70,50,14
+2887, Tcaritcyno ,15,transport,agency,50,8,10,15,2,64,64,64
+99, Kommunarka ,0,walk,agency,100,38,2,9,2,55,34,11
+1292, Kievskaia ,2,walk,agency,50,2,7,9,1,35,17,9
+3161,No data,0,transport,developer,50,18,3,5,2,55,36,12
+888, Nekrasovka ,8,walk,developer,50,18,14,17,1,38,19,8
+3268, Ramenki ,12,walk,developer,70,5,6,17,2,54,34,10
+2390, Krasnopresnenskaia ,12,walk,agency,0,11,11,14,3,115,85,12
+1728, Serpukhovskaia ,19,walk,agency,0,26,4,10,2,70,58,10
+4087,No data,0,walk,agency,0,19,6,8,4,64,64,64
+2672, Piatnitckoe shosse ,23,transport,developer,50,7,10,14,3,64,64,64
+3188, Altufevo ,6,walk,developer,50,24,6,12,2,64,37,8
+2666, Fili ,17,transport,developer,40,13,13,16,1,40,20,10
+461, Skhodnenskaia ,16,walk,owner,0,28,3,3,5,64,64,64
+1539, Salarevo ,15,walk,agency,50,80,12,25,3,8,58,10
+2792,No data,0,walk,developer,50,73,8,30,2,64,64,64
+495,No data,0,walk,owner,0,16,5,10,2,68,33,14
+3352,No data,0,walk,developer,100,11,4,12,1,40,20,10
+3787, Medvedkovo ,15,walk,agency,50,1,12,14,4,113,67,10
+2348, Delovoi tcentr ,8,walk,agency,0,5,5,6,2,55,35,10
+501, Rasskazovka ,11,walk,developer,50,4,19,20,1,64,64,64
+2063,No data,0,transport,developer,50,5,9,25,2,42,30,8
+2618, Marksistskaia ,6,walk,agency,0,36,3,12,4,95,73,12
+2743, Frunzenskaia ,13,walk,agency,0,4,5,12,6,245,150,20
+4048,No data,0,walk,agency,0,13,9,9,4,64,64,64
+3093, Petrovskii park ,11,walk,developer,50,9,7,10,2,44,32,8
+594,No data,0,walk,developer,60,6,11,12,2,55,33,9
+999,No data,0,walk,developer,0,24,2,9,1,37,20,7
+3705,No data,0,walk,developer,50,3,1,5,1,45,23,9
+174, Riazanskii prospekt ,5,walk,agency,50,150,4,12,1,39,20,10
+217,No data,0,walk,agency,0,19,2,4,2,74,35,13
+4053,No data,0,walk,agency,0,26,29,57,4,64,64,64
+1395, Tulskaia ,19,walk,agency,50,7,13,14,2,44,28,10
+964, Kurskaia ,12,walk,developer,0,26,1,5,1,46,22,8
+2893, Filatov Lug ,6,walk,agency,50,10,3,15,1,64,64,64
+1289, Piatnitckoe shosse ,15,walk,agency,80,13,14,14,1,40,20,8
+2534, Prospekt Mira ,6,walk,agency,0,64,7,17,3,133,96,30
+1915,No data,0,walk,agency,0,5,10,23,4,64,64,64
+3969, Konkovo ,16,walk,developer,50,36,10,17,1,39,19,8
+3788, Filatov Lug ,6,walk,agency,50,5,12,15,3,64,64,64
+2760, Fonvizinskaia ,13,walk,developer,0,23,6,16,1,38,19,10
+156, Ulitca Akademika Iangelia ,6,walk,agency,50,64,4,12,1,39,20,10
+800, Domodedovskaia ,11,walk,developer,50,43,2,12,1,33,18,8
+2857, Profsoiuznaia ,2,walk,developer,50,3,2,8,1,33,18,8
+3279, Rimskaia ,16,walk,developer,50,4,6,12,1,64,64,64
+1255, Beliaevo ,12,walk,agency,60,22,11,12,1,35,22,10
+2073, Solntcevo ,16,walk,agency,50,8,12,17,1,40,20,9
+1027, Strogino ,9,walk,agency,50,23,13,26,3,80,45,10
+95, Bibirevo ,0,walk,agency,100,15,4,12,2,53,39,10
+1188, Kommunarka ,12,transport,developer,100,47,10,10,+,51,21,14
+240, Kurskaia ,14,walk,agency,50,31,4,5,1,45,20,10
+1003, Altufevo ,9,transport,agency,0,23,11,16,3,64,64,64
+3173, Vodnyi stadion ,16,walk,developer,50,7,3,5,1,32,18,7
+3295, Chertanovskaia ,11,walk,developer,25,2,1,17,1,5,19,8
+2407, Krasnopresnenskaia ,12,walk,agency,0,176,6,8,4,125,79,21
+4040,No data,0,walk,agency,0,9,77,95,2,64,64,64
+465, Nagornaia ,2,walk,developer,30,29,10,25,2,64,64,64
+2821, Bratislavskaia ,12,walk,developer,50,17,13,17,1,64,64,64
+2222, Barrikadnaia ,15,walk,agency,0,50,12,22,3,64,64,64
+2091, Seligerskaia ,16,transport,agency,50,9,6,14,1,5,18,7
+3915,No data,0,walk,developer,50,24,22,22,1,21,13,3
+1278, Prazhskaia ,9,walk,agency,100,12,15,17,1,40,20,9
+2985, Novoperedelkino ,5,walk,agency,50,7,16,17,1,39,18,8
+1602, Buninskaia Alleia ,19,transport,agency,50,26,1,9,2,64,64,64
+1840, Pushkinskaia ,3,walk,agency,0,51,5,11,4,185,107,18
+1338, Lefortovo ,10,walk,agency,30,24,6,9,3,62,39,10
+177, Buninskaia Alleia ,8,transport,agency,50,92,6,17,1,38,18,6
+2244, Smolenskaia ,3,walk,agency,0,24,5,8,3,64,64,64
+1582, Bratislavskaia ,21,walk,agency,50,13,13,25,1,64,64,64
+4141,No data,0,walk,agency,0,58,2,4,5,64,64,64
+937, Dinamo ,10,walk,developer,50,45,4,17,2,60,35,10
+2468, Otradnoe ,14,walk,developer,50,2,3,9,1,39,20,9
+4203,No data,0,walk,agency,0,103,5,17,5,64,64,64
+73, Kuntcevskaia ,15,walk,owner,0,115,6,9,1,33,19,7
+2566, Mendeleevskaia ,5,walk,agency,0,14,2,7,3,80,55,9
+1192, Vykhino ,9,walk,developer,75,5,17,25,1,64,64,64
+831, Kievskaia ,11,walk,developer,0,26,6,8,3,72,47,9
+2436, Ulitca 1905 goda ,14,walk,agency,0,25,8,44,+,8,26,7
+4174,No data,0,walk,agency,0,31,23,23,6,64,64,64
+2458,No data,0,walk,developer,0,30,16,16,4,64,64,64
+4118,No data,0,walk,agency,0,39,6,7,5,64,64,64
+4005, Mezhdunarodnaia ,2,walk,developer,0,184,34,85,3,64,64,64
+52, Botanicheskii sad ,10,walk,owner,0,26,7,16,2,57,33,10
+402, Arbatskaia ,9,walk,developer,50,16,22,24,1,35,18,10
+734, Kurskaia ,11,walk,developer,0,62,3,9,3,64,64,64
+436, Sportivnaia ,7,walk,developer,50,39,3,6,4,64,64,64
+3534, Nakhimovskii prospekt ,17,walk,agency,0,15,3,5,3,64,64,64
+1910,No data,0,walk,agency,0,7,6,9,2,2,30,6
+564, Ulitca Akademika Iangelia ,11,walk,owner,0,21,6,25,1,64,64,64
+1779, Trubnaia ,7,walk,agency,0,56,3,5,3,113,51,13
+26, Altufevo ,20,walk,realtor,0,81,2,3,5,270,150,20
+1222, Prospekt Vernadskogo ,5,walk,agency,100,9,4,12,1,37,19,10
+214, Domodedovskaia ,15,walk,agency,60,10,6,12,1,30,12,6
+2240, Lubianka ,6,walk,agency,0,48,6,8,4,64,64,64
+2266, Kitai-gorod ,3,walk,agency,0,32,3,6,3,64,64,64
+3544,No data,0,walk,developer,50,35,2,17,1,38,20,9
+3739,No data,0,transport,developer,50,36,9,12,1,41,20,9
+3481, Mezhdunarodnaia ,7,walk,developer,0,112,57,75,2,64,64,64
+1064,No data,0,transport,developer,60,14,1,12,1,64,64,64
+1096, Narodnoe Opolchenie ,16,walk,developer,50,8,4,5,2,43,31,7
+2459,No data,0,walk,agency,50,9,5,9,1,33,20,7
+2380, Kitai-gorod ,5,walk,agency,0,22,3,6,3,115,88,15
+321,No data,0,walk,owner,0,10,3,16,5,158,92,18
+2680, Bulvar Rokossovskogo ,10,transport,agency,100,31,7,9,1,6,19,6
+605,No data,0,walk,agency,0,133,5,6,5,315,185,25
+3047, Park kultury ,6,walk,agency,0,2,3,6,3,64,64,64
+1432,No data,0,walk,agency,50,29,1,3,2,64,64,64
+1116, Polianka ,4,walk,developer,0,5,3,15,1,45,30,10
+2323,No data,0,walk,agency,0,11,10,14,2,140,90,18
+527, Okskaia ,15,walk,developer,50,11,13,19,1,40,20,10
+3054, Medvedkovo ,16,walk,developer,0,17,10,17,1,64,64,64
+4077,No data,0,walk,agency,0,17,45,77,2,64,64,64
+1642, Salarevo ,15,walk,agency,50,15,6,15,1,64,64,64
+4129,No data,0,walk,agency,0,65,8,12,3,64,64,64
+44, Rimskaia ,7,walk,realtor,99,390,6,17,1,40,21,10
+2258, Maiakovskaia ,10,walk,agency,0,28,4,6,3,64,64,64
+3979, Rasskazovka ,19,transport,developer,90,4,4,4,1,32,18,7
+2902, Bulvar Admirala Ushakova ,8,walk,developer,50,31,16,17,3,76,55,10
+354,No data,0,walk,owner,0,11,1,12,2,48,33,7
+785, Rasskazovka ,10,walk,developer,50,29,2,17,1,38,20,10
+3470, Nizhegorodskaia ,15,walk,developer,60,0,5,5,2,42,27,6
+1345, Fonvizinskaia ,3,walk,agency,50,20,10,25,1,25,18,5
+1652, Preobrazhenskaia ploshchad ,15,walk,developer,50,74,8,14,1,38,20,9
+3472, Michurinskii prospekt ,18,walk,developer,50,52,9,25,3,64,64,64
+3360, Profsoiuznaia ,11,walk,developer,50,28,4,17,1,38,20,9
+534, Rimskaia ,13,walk,developer,50,11,12,12,1,35,19,8
+718, Timiriazevskaia ,15,walk,agency,50,2,2,12,1,64,64,64
+2844,No data,0,walk,agency,0,18,3,22,1,64,64,64
+3102, Proletarskaia ,10,walk,developer,50,1,4,9,1,32,18,6
+256, Kievskaia ,5,walk,agency,0,29,2,9,2,64,64,64
+3443, Ulitca Gorchakova ,6,walk,owner,0,19,3,9,1,42,20,8
+761, Kitai-gorod ,7,walk,developer,50,4,2,3,2,52,40,9
+1800, Kropotkinskaia ,8,walk,agency,0,61,2,4,3,130,70,22
+1334,No data,0,walk,agency,50,24,9,14,2,58,33,9
+2095, Dinamo ,17,walk,agency,35,26,4,8,3,81,54,10
+3836,No data,0,walk,developer,50,17,4,16,1,38,20,9
+1322, Rizhskaia ,8,walk,agency,30,31,9,9,1,34,18,9
+1022, Vodnyi stadion ,8,walk,agency,20,42,8,26,2,70,33,30
+2721, Maiakovskaia ,3,walk,agency,0,26,6,8,4,90,53,12
+291, Perovo ,10,walk,developer,50,31,8,9,1,33,18,7
+3827, Kakhovskaia ,5,walk,developer,50,9,18,21,1,64,64,64
+811, Kuzminki ,12,walk,developer,50,21,4,5,2,45,32,7
+3438,No data,0,walk,developer,50,24,13,16,1,43,21,10
+1299, Petrovsko-Razumovskaia ,13,walk,agency,70,17,9,14,1,64,64,64
+1569, Buninskaia Alleia ,5,transport,agency,50,2,8,17,1,3,12,23
+903, Planernaia ,23,transport,developer,50,11,7,9,2,64,64,64
+263, Salarevo ,6,transport,developer,0,10,9,17,1,38,19,8
+1589, Buninskaia Alleia ,17,transport,agency,50,10,13,17,1,64,64,64
+2232, Sokol ,13,walk,agency,0,131,6,57,3,64,64,64
+1216, Nakhimovskii prospekt ,19,walk,agency,50,15,10,12,2,45,28,8
+2531, Tretiakovskaia ,5,walk,agency,0,36,2,6,4,148,79,20
+56, Bibirevo ,6,transport,realtor,50,26,6,12,2,52,30,9
+1437, Petrovskii park ,7,transport,agency,50,0,10,16,3,64,64,64
+1615, Buninskaia Alleia ,16,transport,agency,50,28,3,10,1,64,64,64
+2973, Universitet ,3,walk,agency,50,3,7,9,3,67,50,9
+3553, Tekstilshchiki ,15,walk,developer,50,12,5,5,3,73,50,9
+1370, Oktiabrskaia ,6,walk,agency,0,5,4,7,2,55,30,18
+803,No data,0,transport,developer,55,46,9,9,1,33,19,7
+2812, Ozernaia ,22,walk,developer,50,27,15,21,2,48,32,8
+1477, Salarevo ,17,walk,agency,50,14,15,25,2,64,64,64
+2402, Barrikadnaia ,14,walk,agency,0,27,15,17,3,130,68,15
+1961, Novoslobodskaia ,7,walk,agency,0,4,3,12,2,64,64,64
+2406, Arbatskaia ,10,walk,agency,0,200,4,5,2,120,71,15
+3815, Fili ,11,walk,developer,50,52,2,14,2,64,64,64
+3771, Kommunarka ,11,walk,agency,50,8,13,15,1,3,19,10
+1024, Tverskaia ,7,walk,agency,60,14,4,8,2,58,32,8
+12, Perovo ,15,walk,realtor,40,5304,2,5,1,31,17,7
+787, Mezhdunarodnaia ,2,walk,developer,0,149,20,85,2,64,64,64
+322, Annino ,12,walk,developer,50,55,5,25,1,64,64,64
+1187, Mezhdunarodnaia ,5,walk,developer,0,20,35,79,2,64,64,64
+2182, Shchukinskaia ,14,walk,agency,0,33,37,48,4,64,64,64
+3303, Tverskaia ,7,walk,developer,0,30,5,6,3,70,44,7
+1948, Park kultury ,11,walk,agency,0,185,4,6,3,64,64,64
+1803,No data,0,walk,agency,0,26,5,25,3,100,88,10
+3403,No data,0,walk,developer,50,12,10,19,1,42,21,10
+4078,No data,0,walk,agency,0,6,4,5,5,64,64,64
+1426, Preobrazhenskaia ploshchad ,14,walk,developer,30,20,3,12,1,38,19,8
+3095, Kitai-gorod ,11,walk,developer,50,33,3,9,2,35,23,6
+3064,No data,0,walk,developer,80,19,15,17,2,64,64,64
+2829, Medvedkovo ,8,walk,developer,50,20,1,9,2,44,32,7
+2525, Shchukinskaia ,12,walk,agency,0,2,16,29,4,165,95,20
+2577,No data,0,walk,agency,0,216,29,30,6,295,156,16
+1509, Salarevo ,17,walk,agency,50,32,20,25,1,6,10,19
+3339, Butyrskaia ,10,walk,developer,50,70,2,9,1,40,20,9
+2522,No data,0,walk,agency,0,13,7,18,4,124,91,10
+416, Aviamotornaia ,10,walk,developer,50,10,8,23,2,47,32,9
+3377, Stakhanovskaia ,9,walk,owner,0,5,217,71919,2,64,64,64
+2369, Serpukhovskaia ,10,walk,agency,0,12,5,14,2,75,45,13
+227, Tekstilshchiki ,12,walk,agency,46,42,13,16,1,8,19,7
+690, Tretiakovskaia ,2,walk,agency,0,62,2,5,3,64,64,64
+1450, Olkhovaia ,26,transport,agency,50,11,1,5,2,64,64,64
+4121,No data,0,walk,agency,0,65,5,5,5,64,64,64
+2503, Marina Roshcha ,10,walk,developer,50,14,5,16,1,36,19,8
+2834, Pechatniki ,8,walk,owner,0,6,16,16,2,50,25,17
+2763, Kashirskaia ,14,walk,developer,50,16,9,12,1,40,20,9
+3232, Filatov Lug ,57,transport,developer,60,8,1,3,1,64,64,64
+3274, Ulitca 1905 goda ,14,walk,agency,25,18,16,44,+,50,21,14
+1600, Domodedovskaia ,18,walk,agency,50,7,4,24,3,2,38,12
+3854,No data,0,transport,developer,50,8,3,5,1,33,18,6
+183, Novokosino ,6,walk,owner,0,246,9,17,1,45,30,15
+3677, Shelepikha ,14,walk,developer,50,2,24,48,2,52,33,9
+1162,No data,0,walk,developer,60,50,4,9,2,64,64,64
+486, Ulitca Skobelevskaia ,12,walk,owner,0,9,15,33,2,64,64,64
+802, Rasskazovka ,16,transport,developer,50,12,6,11,2,45,32,9
+1055, Ploshchad Ilicha ,10,walk,developer,50,11,9,10,1,33,18,8
+1720, Novokuznetckaia ,16,walk,agency,0,28,3,7,2,72,62,8
+139, Piatnitckoe shosse ,40,transport,agency,60,15,3,17,1,41,20,10
+3042, Babushkinskaia ,12,walk,owner,0,2,8,9,1,34,18,7
+4015, Marksistskaia ,11,walk,developer,50,4,3,4,2,60,31,18
+266, Ulitca 1905 goda ,15,walk,owner,0,25,8,12,+,64,64,64
+2387, TcSKA ,5,walk,agency,0,5,27,33,4,150,104,5
+3536, Piatnitckoe shosse ,24,transport,developer,80,8,8,9,3,65,40,10
+63, Piatnitckoe shosse ,25,transport,realtor,50,288,9,17,3,87,61,6
+907, Novogireevo ,11,walk,developer,50,4,9,12,2,42,31,7
+1225, Mitino ,19,walk,agency,50,37,8,14,1,45,25,12
+3570, Ulitca Akademika Iangelia ,6,walk,developer,50,29,16,22,2,60,37,10
+3930, Tcaritcyno ,4,transport,developer,50,4,7,11,1,43,21,11
+3184, Petrovskii park ,10,walk,developer,40,13,7,11,1,64,23,23
+3344, Novogireevo ,14,transport,agency,30,28,4,9,3,5,43,8
+3407, Beliaevo ,12,walk,developer,50,16,5,15,2,40,30,7
+2302, Teatralnaia ,10,walk,agency,0,30,4,5,4,135,117,12
+1926, Narodnoe Opolchenie ,20,transport,agency,0,6,1,4,6,64,64,64
+1017, Nekrasovka ,11,walk,agency,100,6,3,17,2,55,28,10
+3997, Akademicheskaia ,10,walk,developer,50,26,10,18,2,64,64,64
+3984, Solntcevo ,19,walk,developer,70,8,6,17,+,64,64,64
+3832, Skhodnenskaia ,14,walk,developer,50,25,8,12,1,35,19,7
+3894, Prospekt Vernadskogo ,7,walk,agency,50,19,7,9,1,5,10,4
+4177,No data,0,walk,agency,0,17,5,6,6,64,64,64
+3990, Marino ,10,walk,developer,0,6,13,14,1,45,21,12
+3046, Beliaevo ,15,transport,developer,50,35,20,22,2,58,36,10
+1138,No data,0,walk,developer,50,10,10,18,1,36,19,9
+3125, Arbatskaia ,12,walk,owner,0,4,5,7,2,64,64,64
+279, Fili ,9,walk,developer,50,30,20,20,2,60,36,9
+3830, Okskaia ,14,walk,developer,99,26,3,33,1,64,64,64
+3402, Mezhdunarodnaia ,3,walk,developer,0,115,50,85,2,64,64,64
+1623, Miakinino ,36,transport,agency,50,17,5,15,1,64,64,64
+358, Okskaia ,5,walk,developer,50,32,3,5,1,33,18,7
+3116, Konkovo ,5,walk,developer,0,25,7,9,2,64,64,64
+299, Kommunarka ,9,walk,agency,0,16,6,14,1,64,64,64
+1850, Maiakovskaia ,3,walk,agency,0,53,4,6,4,125,73,17
+1260, Fili ,17,walk,agency,50,24,8,31,3,70,49,7
+1904, Strogino ,10,walk,agency,0,27,12,22,2,59,36,10
+2218, Barrikadnaia ,15,walk,agency,0,50,12,22,3,64,64,64
+3797, Avtozavodskaia ,10,walk,developer,0,8,1,14,1,38,20,8
+2477, Kommunarka ,25,transport,developer,0,7,10,17,2,55,35,11
+415, Okskaia ,9,walk,developer,50,44,11,17,1,45,24,10
+2356, Lubianka ,3,walk,agency,0,214,4,5,2,90,50,15
+3562, Sviblovo ,7,walk,developer,50,12,9,17,1,37,19,8
+1532, Ulitca Skobelevskaia ,11,walk,agency,50,22,14,17,2,7,30,21
+1235, Strogino ,5,walk,agency,100,4,12,12,1,38,19,9
+2736,No data,0,walk,agency,0,27,22,25,3,180,99,25
+3366, Sviblovo ,15,walk,developer,50,1,17,17,1,38,20,10
+1973, Okhotnyi riad ,3,walk,agency,0,199,10,10,5,64,64,64
+2852, Bulvar Rokossovskogo ,19,walk,developer,50,21,18,24,2,40,28,9
+2181, Barrikadnaia ,14,walk,agency,0,30,15,18,3,64,64,64
+3428, Okskaia ,11,walk,developer,60,53,9,9,2,64,64,64
+1242, Buninskaia Alleia ,2,transport,agency,70,8,9,16,1,40,20,10
+2949,No data,0,transport,agency,35,17,6,12,1,36,20,7
+2124, Leninskii prospekt ,6,walk,agency,0,68,10,18,3,64,64,64
+1487, Filatov Lug ,11,walk,agency,50,11,4,15,1,6,11,4
+1545, Filatov Lug ,5,walk,agency,50,21,3,9,1,36,14,10
+3766, Dinamo ,14,walk,agency,50,2,6,9,1,32,19,6
+3089, Alekseevskaia ,21,walk,developer,50,26,2,5,2,45,31,6
+58, Oktiabrskoe pole ,7,walk,realtor,100,35,10,14,3,115,70,20
+76, Shchelkovskaia ,12,walk,realtor,50,61,4,14,1,38,21,10
+368, Kievskaia ,5,walk,developer,50,52,2,9,2,53,33,7
+1186, Alekseevskaia ,17,walk,developer,50,0,1,9,1,33,18,7
+2619, Narodnoe Opolchenie ,14,walk,agency,0,62,19,20,3,110,58,15
+1114, Kolomenskaia ,18,transport,developer,50,13,8,17,1,64,64,64
+1020, Baumanskaia ,6,walk,agency,20,25,7,12,3,95,65,10
+2290, Fonvizinskaia ,8,walk,agency,0,22,9,12,3,64,64,64
+2044,No data,0,walk,agency,0,143,4,17,4,64,64,64
+3986, Okskaia ,4,walk,developer,40,1,2,4,1,35,18,6
+2664,No data,0,walk,developer,50,38,21,22,1,39,20,10
+1213, Fili ,16,transport,developer,50,29,16,16,1,36,19,7
+1557, Novogireevo ,3,walk,agency,50,36,1,9,1,6,22,4
+908,No data,0,walk,developer,50,17,3,9,2,60,36,8
+1729, Shabolovskaia ,8,walk,agency,0,26,7,21,3,125,80,10
+3277, Universitet ,15,walk,developer,50,3,9,9,2,70,38,8
+124, Dinamo ,0,walk,agency,100,5,2,5,1,32,18,5
+1084, Khovrino ,38,transport,agency,0,89,6,9,3,64,64,64
+3088, Kolomenskaia ,19,walk,developer,50,11,9,20,1,64,64,64
+1480, Ulitca Skobelevskaia ,13,walk,agency,50,8,16,25,1,9,12,3
+2487,No data,0,transport,developer,50,37,10,16,2,64,64,64
+3848, Belorusskaia ,4,walk,developer,0,19,1,9,2,64,64,64
+429, Konkovo ,13,walk,developer,50,9,2,9,1,64,64,64
+1732, Oktiabrskaia ,9,walk,agency,0,62,8,9,5,170,74,15
+665, Shabolovskaia ,8,walk,agency,0,68,3,18,4,64,64,64
+2211, Smolenskaia ,6,walk,agency,0,124,2,4,4,64,64,64
+4219,No data,0,walk,agency,0,43,8,8,5,64,64,64
+829,No data,0,walk,developer,50,6,4,5,1,4,21,6
+3283, Salarevo ,12,transport,developer,50,48,2,24,1,37,19,9
+442, Elektrozavodskaia ,12,walk,developer,50,8,2,14,2,63,39,10
+3011, Maiakovskaia ,6,walk,agency,0,40,5,7,3,150,100,20
+1552, Rasskazovka ,14,transport,agency,0,7,16,17,3,9,55,10
+433, Kuzminki ,10,walk,developer,50,3,3,9,1,64,64,64
+2409, Kropotkinskaia ,9,walk,agency,0,208,4,6,3,150,75,23
+387, Salarevo ,8,transport,developer,50,44,17,22,1,39,20,10
+30, Sukharevskaia ,5,walk,agency,0,80,8,9,3,76,49,12
+1754, Akademicheskaia ,12,walk,agency,0,24,8,21,3,110,60,10
+203, Bratislavskaia ,20,walk,agency,0,88,1,5,2,46,35,6
+4101,No data,0,walk,agency,0,40,5,16,5,64,64,64
+3621,No data,0,walk,developer,50,15,6,9,1,34,18,7
+3364, Sokolniki ,14,walk,agency,50,29,9,12,1,40,20,9
+4162,No data,0,walk,agency,0,14,7,7,3,64,64,64
+324,No data,0,walk,developer,0,7,20,22,2,60,35,10
+3105,No data,0,walk,owner,0,27,23,24,1,56,22,18
+4168,No data,0,walk,agency,0,31,37,73,3,64,64,64
+2186, Kropotkinskaia ,6,walk,agency,0,24,2,3,4,64,64,64
+2937, Babushkinskaia ,5,walk,agency,70,17,11,12,1,38,21,9
+478,No data,0,walk,developer,50,22,5,14,3,65,48,8
+426, Oktiabrskoe pole ,11,transport,developer,50,34,13,22,1,35,19,8
+2415, Salarevo ,20,walk,developer,50,15,12,24,2,60,38,10
+443, Akademicheskaia ,4,walk,owner,0,15,8,19,1,64,64,64
+893, Dmitrovskaia ,15,walk,developer,50,12,21,47,1,64,64,64
+668, Frunzenskaia ,13,walk,agency,0,8,5,7,6,64,64,64
+3902, Nakhimovskii prospekt ,3,walk,developer,50,5,3,12,2,45,31,8
+1632, Zhulebino ,4,walk,agency,50,38,5,14,2,4,28,8
+1044, Tcaritcyno ,9,transport,agency,100,5,2,12,1,39,20,9
+192,No data,0,walk,owner,0,144,4,10,1,45,30,15
+567, Mezhdunarodnaia ,6,walk,developer,0,25,54,65,2,145,140,5
+4210,No data,0,walk,agency,0,26,4,5,4,64,64,64
+1261, Voikovskaia ,12,walk,agency,70,13,13,14,1,45,22,11
+6, Riazanskii prospekt ,5,walk,realtor,50,458,9,12,1,35,20,10
+3468, Lukhmanovskaia ,11,transport,developer,50,36,14,17,1,64,64,64
+439, Pechatniki ,7,walk,developer,50,11,17,17,2,60,36,10
+289, Bibirevo ,16,walk,developer,50,32,4,12,2,53,30,8
+1237, Lefortovo ,14,walk,agency,50,31,3,9,2,46,28,6
+1006, Barrikadnaia ,10,walk,agency,0,21,4,5,2,64,64,64
+3220, Elektrozavodskaia ,15,walk,developer,50,47,5,16,3,64,64,64
+2341, Krasnopresnenskaia ,14,walk,agency,0,50,6,8,5,150,106,25
+2592, Tulskaia ,11,walk,agency,0,37,3,3,3,96,70,10
+1374, Alekseevskaia ,5,walk,agency,70,8,5,12,1,40,20,10
+3835, Marino ,11,walk,developer,50,13,7,14,2,54,35,9
+3451, Bagrationovskaia ,12,walk,developer,50,5,8,9,1,33,18,7
+3873, Vodnyi stadion ,9,walk,developer,50,1,24,28,1,64,64,64
+1513, Planernaia ,24,transport,agency,50,20,3,5,2,64,64,64
+2918, Kommunarka ,12,transport,developer,50,11,12,16,+,65,32,12
+897, Smolenskaia ,5,walk,developer,50,8,3,6,2,64,64,64
+2716, Smolenskaia ,9,walk,agency,0,11,7,7,3,65,47,16
+1281, Olkhovaia ,16,walk,agency,50,28,3,17,1,43,22,10
+194, Turgenevskaia ,19,walk,owner,0,18,3,3,1,64,64,64
+450,No data,0,walk,owner,0,59,23,25,3,64,64,64
+3168, Piatnitckoe shosse ,10,walk,developer,50,38,14,17,2,55,35,9
+2587, Smolenskaia ,9,walk,agency,0,47,3,10,3,85,60,12
+1765, Fonvizinskaia ,7,walk,agency,0,8,6,21,3,110,68,15
+29, Sukharevskaia ,5,walk,agency,0,72,7,9,3,79,50,12
+3927, Novogireevo ,21,walk,developer,50,31,6,9,1,33,18,7
+1844, Kitai-gorod ,5,walk,agency,0,26,3,6,3,115,92,10
+4179,No data,0,walk,agency,0,104,4,7,6,64,64,64
+4194,No data,0,walk,agency,0,77,5,7,4,64,64,64
+2897, Tekstilshchiki ,15,walk,owner,0,23,3,7,1,64,64,64
+910,No data,0,walk,developer,50,50,3,9,3,70,34,24
+1427,No data,0,walk,agency,50,28,13,17,2,64,64,64
