@@ -1,24 +1,26 @@
 import pandas as pd
 from sklearn.preprocessing import MinMaxScaler
 
+
 class ETL:
     def __init__(self, path_to_file, is_test: bool):
         self.df = pd.read_csv(path_to_file)
         self.is_test = is_test
         self.columns = self.df.columns
 
-    def trainsform(self):
+    def transform(self):
         x, y = None, None
 
-        # В датасете в колонке rooms какая-то дрянь лежит, я её тупо выкинул. 
+        # В датасете в колонке rooms какая-то дрянь лежит, я тупо на 0 заменил. 
         # По хорошему нужно посмотреть в дату и придумать что с ней делать
-        df = self.df[self.df["rooms"]!="+"]
+        self.df.loc[self.df["rooms"]=="+", "rooms"] = 0
+
 
         if not self.is_test:
-            x = df.iloc[:, 1:]
-            y = df.iloc[:, 0]
+            y = self.df["price"]
+            x = self.df.drop(columns=["price"])
         else:
-            x = df
+            x = self.df
         
         scaler = MinMaxScaler()
 
